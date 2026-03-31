@@ -1,5 +1,7 @@
 # ExercicioReactNativeMongo
 
-Leonardo Santos
-Gabriel Andrade
-Matheus Oliveira
+# Leonardo Santos
+
+# Gabriel Andrade
+
+# Matheus Oliveira
